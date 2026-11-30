@@ -11,7 +11,7 @@ botao.addEventListener("click", () => {
 
 
 
-const numeroDestino = "5511940291787"; // troque pelo seu: 55 + DDD + número, só dígitos
+const numeroDestino = "5511990086161"; // troque pelo seu: 55 + DDD + número, só dígitos
 
 document.getElementById("formContato").addEventListener("submit", function (e) {
     e.preventDefault();
